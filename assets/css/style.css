@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Libre+Baskerville:wght@400;700&display=swap');
+
+body {
+    background:#f4efe6;
+    font-family:'Libre Baskerville', serif;
+    color:#111;
+}
+
+h1,h2,h3,h4,h5 {
+    font-family:'Playfair Display', serif;
+    font-weight:900;
+}
+
+.top-bar {
+    border-bottom:1px solid #c8c2b8;
+    font-size:0.85rem;
+    padding:6px 0;
+}
+
+.site-title {
+    font-size:3.5rem;
+    text-align:center;
+    margin-top:25px;
+}
+
+.site-subtitle {
+    text-align:center;
+    font-style:italic;
+    margin-bottom:15px;
+}
+
+.navbar-custom {
+    border-top:1px solid #111;
+    border-bottom:1px solid #111;
+}
+
+.breaking-news {
+    background:#8b0000;
+    color:white;
+    padding:8px;
+    font-weight:bold;
+}
+
+.hero-title {
+    font-size:2.6rem;
+    margin-top:15px;
+}
+
+.section-title {
+    margin-top:40px;
+    border-bottom:2px solid #111;
+    padding-bottom:5px;
+}
+
+.footer {
+    background:#1c1c1c;
+    color:white;
+    padding:50px 0;
+    margin-top:70px;
+}
+
+.footer h5 {
+    font-family:'Playfair Display', serif;
+}
+
+.article-meta {
+    font-size:0.85rem;
+    color:#666;
+}
+
+.sidebar-box {
+    background:#fff;
+    padding:15px;
+    border:1px solid #ddd;
+    margin-bottom:20px;
+}
+
+.card-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    position: relative;
+}
+
+/* Overlay escuro para melhorar leitura */
+.card-cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: inherit;
+}
+
+/* Garante que o conteúdo fique acima do overlay */
+.card-cover > div {
+    position: relative;
+    z-index: 2;
+}
+
+/* Imagens específicas */
+.bg-esporte {
+    background-image: url('../images/arcos_olimpicos-4-1024x731.png');
+}
+
+.bg-mundo {
+    background-image: url('../images/politicos.webp');
+}
+
+.bg-tecnologia {
+    background-image: url('../images/museu.webp');
+}
+
